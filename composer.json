@@ -1,0 +1,7 @@
+{
+  "name": "voltixtech/voltix-gestor-tp12",
+  "description": "Proyecto integrador TP 12 - Diseno de Interface (3er Ano)",
+  "require": {
+    "php": ">=8.0"
+  }
+}
